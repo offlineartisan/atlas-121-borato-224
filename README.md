@@ -1,10 +1,16 @@
 # atlas-121-borato-224
 
-Lexicon 224 digital reverb emulation modeling classic early-digital algorithms
+**Early cloud** · Modulate early reflections and a diffuse tail.
+
+![Atlas 121 Early cloud CLAP editor with Room, Motion, Diffuse and Blend controls](docs/screenshot.png)
+
+[More in Reverb and space](https://github.com/offlineartisan/gedk-atlas#reverb-and-space) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [filipeborato/borato-224](https://github.com/filipeborato/borato-224) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Lexicon 224 digital reverb emulation modeling classic early-digital algorithms
 
 ## Download (Linux & macOS CLAP)
 
