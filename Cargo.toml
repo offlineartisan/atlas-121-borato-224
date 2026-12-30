@@ -1,6 +1,6 @@
 [package]
 name = "atlas-121-borato-224"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Lexicon 224 digital reverb emulation modeling classic early-digital algorithms"
